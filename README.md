@@ -1,10 +1,10 @@
 # Colab_handouts_PSI
 Dispense Google Colab, corso PSI-Varese, Università degli Studi dell'Insubria.
 
-Contiene parti che sono traduzione e addattamento di:
+Contiene parti che sono traduzione e adattamento di:
 
 - Probability for Computer Science, D. Forsyth, Springer Nature, 2018
-- Probability for Computer Science (CS109 Course Reader), C. Piech, Standford, 2024
+- Probability for Computer Science (CS109 Course Reader), C. Piech, Stanford, 2024
 - Probability and Statistics for Computer Scientists, M. Baron, CRC Press, 2014
 
 # Come utilizzare
@@ -25,7 +25,7 @@ Per esempio, per il primo file:
 - assicurati di avere installato [jupyter](https://jupyter.org/install)
 - apri il file [NOME_DEL_FILE].ipynb con jupyter notebook
 
-Per usare facilmente la liberira [manim](https://www.manim.community), è meglio usare il [Docker](https://www.docker.com/) container con le librerie già installate:
+Per usare facilmente la libreria [manim](https://www.manim.community), è meglio usare il [Docker](https://www.docker.com/) container con le librerie già installate:
 
 - Dopo installare Docker, esegui il build dell'immagine e fai partire il container con il comando:
 ```bash
